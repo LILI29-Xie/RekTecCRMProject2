@@ -3,7 +3,10 @@
 ################################################################################
 
 /.vs
-/4.Workflow/RekTec.Test.Workflow.Account/bin/Debug/net462
-/3.Plugin/RekTec.Test.Product.Plugin/bin/Debug/net462
-/2.HiddenApi/RekTec.Test.HiddenAPI.Account/bin/Debug/net462
+/4.Workflow/RekTec.Test.Workflow.Account/bin
+/3.Plugin/RekTec.Test.Product.Plugin/bin
+/2.HiddenApi/RekTec.Test.HiddenAPI.Account/bin
 /1.Common/RekTec.Test.Common/obj
+/4.Workflow/RekTec.Test.Workflow.Account/obj
+/2.HiddenApi/RekTec.Test.HiddenAPI.Account/obj
+/3.Plugin/RekTec.Test.Product.Plugin/obj

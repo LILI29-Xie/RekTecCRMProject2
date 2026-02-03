@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1.Common", "1.Common", "{9EE8DC81-7731-4122-8D31-39F09AB3D797}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RekTec.Test.Common", "1.Common\RekTec.Test.Common\RekTec.Test.Common.csproj", "{12070BCE-CCF7-4B0E-8FE9-E43A0FAE19A9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2.HiddenApi", "2.HiddenApi", "{5D0DBA7B-B714-4BBD-8633-8A14046922D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RekTec.Test.HiddenAPI.Account", "2.HiddenApi\RekTec.Test.HiddenAPI.Account\RekTec.Test.HiddenAPI.Account.csproj", "{2E2962D6-2D4A-4A5A-AB7B-38C2F26D4C54}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3.Plugin", "3.Plugin", "{5CB4ADC6-AA28-43D1-B317-59F59ABC0C02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RekTec.Test.Product.Plugin", "3.Plugin\RekTec.Test.Product.Plugin\RekTec.Test.Product.Plugin.csproj", "{11662C0B-0E38-4E3F-B40B-77AD773B4F61}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.Workflow", "4.Workflow", "{6530AB76-B28B-432A-8EDF-EAB8CFC9BEF7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RekTec.Test.Workflow.Account", "4.Workflow\RekTec.Test.Workflow.Account\RekTec.Test.Workflow.Account.csproj", "{A36F7EA2-A87F-430D-9F70-00AC732E4007}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{12070BCE-CCF7-4B0E-8FE9-E43A0FAE19A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12070BCE-CCF7-4B0E-8FE9-E43A0FAE19A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12070BCE-CCF7-4B0E-8FE9-E43A0FAE19A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12070BCE-CCF7-4B0E-8FE9-E43A0FAE19A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E2962D6-2D4A-4A5A-AB7B-38C2F26D4C54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E2962D6-2D4A-4A5A-AB7B-38C2F26D4C54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E2962D6-2D4A-4A5A-AB7B-38C2F26D4C54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E2962D6-2D4A-4A5A-AB7B-38C2F26D4C54}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11662C0B-0E38-4E3F-B40B-77AD773B4F61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11662C0B-0E38-4E3F-B40B-77AD773B4F61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11662C0B-0E38-4E3F-B40B-77AD773B4F61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11662C0B-0E38-4E3F-B40B-77AD773B4F61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A36F7EA2-A87F-430D-9F70-00AC732E4007}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A36F7EA2-A87F-430D-9F70-00AC732E4007}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A36F7EA2-A87F-430D-9F70-00AC732E4007}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A36F7EA2-A87F-430D-9F70-00AC732E4007}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{12070BCE-CCF7-4B0E-8FE9-E43A0FAE19A9} = {9EE8DC81-7731-4122-8D31-39F09AB3D797}
+		{2E2962D6-2D4A-4A5A-AB7B-38C2F26D4C54} = {5D0DBA7B-B714-4BBD-8633-8A14046922D6}
+		{11662C0B-0E38-4E3F-B40B-77AD773B4F61} = {5CB4ADC6-AA28-43D1-B317-59F59ABC0C02}
+		{A36F7EA2-A87F-430D-9F70-00AC732E4007} = {6530AB76-B28B-432A-8EDF-EAB8CFC9BEF7}
+	EndGlobalSection
+EndGlobal
